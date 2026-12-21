@@ -119,6 +119,78 @@ streuung_region <- praemien |>
 
 print(streuung_region, n = Inf)
 
+# Vergleich mit KPT als Referenz (gleiche Kategorie, Region, Alter)
+vergleich_kpt <- praemien |>
+  filter(kasse != "KPT") |>
+  inner_join(
+    praemien |>
+      filter(kasse == "KPT") |>
+      select(
+        kategorie, kanton, praemienregion, altersklasse, geschlecht,
+        produkt_kpt = produkt,
+        praemie_kpt_chf = praemie_monat_chf
+      ),
+    by = c(
+      "kategorie", "kanton", "praemienregion", "altersklasse", "geschlecht"
+    )
+  ) |>
+  mutate(
+    differenz_chf = round(praemie_monat_chf - praemie_kpt_chf, 2),
+    index_kpt = round(praemie_monat_chf / praemie_kpt_chf * 100, 1),
+    guenstiger_als_kpt = differenz_chf < 0
+  ) |>
+  select(
+    kategorie, kanton, praemienregion, region, altersklasse, geschlecht,
+    kasse, produkt, praemie_monat_chf, produkt_kpt, praemie_kpt_chf,
+    differenz_chf, index_kpt, guenstiger_als_kpt
+  ) |>
+  arrange(kategorie, region, altersklasse, index_kpt)
+
+if (nrow(vergleich_kpt) == 0) {
+  stop("Keine KPT-Prämien für einen Vergleich vorhanden.")
+}
+
+write_csv(vergleich_kpt, file.path(pfad, "vergleich_kpt.csv"), na = "")
+
+# Zusammenfassung je Kasse und Kategorie (KPT = 100)
+zusammenfassung_kpt <- vergleich_kpt |>
+  summarise(
+    n = n(),
+    median_index = median(index_kpt),
+    median_differenz_chf = median(differenz_chf),
+    anteil_guenstiger = mean(guenstiger_als_kpt),
+    .by = c(kategorie, kasse)
+  ) |>
+  arrange(kategorie, median_index)
+
+print(zusammenfassung_kpt, n = Inf)
+
+# Index gegenüber KPT nach Altersklasse
+index_kpt_alter <- vergleich_kpt |>
+  summarise(
+    median_index = median(index_kpt),
+    .by = c(kategorie, kasse, altersklasse)
+  ) |>
+  arrange(altersklasse) |>
+  pivot_wider(names_from = altersklasse, values_from = median_index) |>
+  arrange(kategorie, kasse)
+
+print(index_kpt_alter, n = Inf)
+
+# Grafik: Index gegenüber KPT
+grafik_kpt <- vergleich_kpt |>
+  ggplot(aes(x = fct_reorder(kasse, index_kpt), y = index_kpt)) +
+  geom_hline(yintercept = 100, linetype = "dashed", colour = "grey40") +
+  geom_boxplot(outlier.size = 0.5) +
+  coord_flip() +
+  facet_wrap(vars(kategorie)) +
+  labs(
+    title = "Prämien im Vergleich zu KPT (KPT = 100)",
+    x = NULL,
+    y = "Index (KPT = 100)"
+  ) +
+  theme_minimal()
+
 # Grafik: Verteilung je Kasse und Kategorie
 grafik_verteilung <- praemien |>
   ggplot(aes(
@@ -172,7 +244,8 @@ grafik_region <- praemien |>
 list(
   verteilung_kassen = grafik_verteilung,
   praemie_nach_alter = grafik_alter,
-  praemie_nach_region = grafik_region
+  praemie_nach_region = grafik_region,
+  vergleich_kpt = grafik_kpt
 ) |>
   iwalk(
     \(grafik, name) ggsave(
