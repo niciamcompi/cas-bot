@@ -18,7 +18,8 @@ praemien_alle <- read_csv(
     region = str_c(kanton, praemienregion, sep = "-")
   ) |>
   left_join(
-    produkte |> select(kasse, produkt, zentrale_leistungen),
+    produkte |>
+      select(kasse, produkt, zentrale_leistungen, kpt_referenzprodukt),
     by = c("kasse", "produkt")
   )
 
@@ -119,19 +120,20 @@ streuung_region <- praemien |>
 
 print(streuung_region, n = Inf)
 
-# Vergleich mit KPT als Referenz (gleiche Kategorie, Region, Alter)
+# Vergleich mit dem zugeordneten KPT-Referenzprodukt (gleiche Region, Alter)
 vergleich_kpt <- praemien |>
-  filter(kasse != "KPT") |>
+  filter(kasse != "KPT", !is.na(kpt_referenzprodukt)) |>
   inner_join(
     praemien |>
       filter(kasse == "KPT") |>
       select(
-        kategorie, kanton, praemienregion, altersklasse, geschlecht,
-        produkt_kpt = produkt,
+        kpt_referenzprodukt = produkt, kanton, praemienregion,
+        altersklasse, geschlecht,
         praemie_kpt_chf = praemie_monat_chf
       ),
     by = c(
-      "kategorie", "kanton", "praemienregion", "altersklasse", "geschlecht"
+      "kpt_referenzprodukt", "kanton", "praemienregion", "altersklasse",
+      "geschlecht"
     )
   ) |>
   mutate(
@@ -141,7 +143,7 @@ vergleich_kpt <- praemien |>
   ) |>
   select(
     kategorie, kanton, praemienregion, region, altersklasse, geschlecht,
-    kasse, produkt, praemie_monat_chf, produkt_kpt, praemie_kpt_chf,
+    kasse, produkt, praemie_monat_chf, kpt_referenzprodukt, praemie_kpt_chf,
     differenz_chf, index_kpt, guenstiger_als_kpt
   ) |>
   arrange(kategorie, region, altersklasse, index_kpt)
