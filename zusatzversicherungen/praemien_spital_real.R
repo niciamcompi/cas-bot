@@ -107,6 +107,19 @@ write_csv(
   na = ""
 )
 
+# Breite Übersicht: Frau und Mann je Alter nebeneinander
+praemien_2026 |>
+  filter(verfuegbar == "ja") |>
+  mutate(spalte = str_c(str_to_lower(geschlecht), "_", alter)) |>
+  arrange(geschlecht, alter) |>
+  pivot_wider(
+    id_cols = c(kasse, produkt, stufe, kpt_referenz, kanton, plz),
+    names_from = spalte,
+    values_from = praemie_monat_chf
+  ) |>
+  arrange(stufe, kasse, produkt, kanton) |>
+  write_csv(file.path(pfad, "praemien_spital_2026_frau_mann.csv"), na = "")
+
 # Tabelle insurance-guide.ch: Tarif 2027, Mann, PLZ 8001, abgefragt 08.12.2026
 praemien_2027 <- tribble(
   ~kasse, ~produkt, ~stufe, ~a30, ~a45, ~a60,
@@ -166,10 +179,10 @@ praemien_2026 |>
   filter(verfuegbar == "ja") |>
   summarise(
     median_chf = median(praemie_monat_chf),
-    .by = c(stufe, kasse, alter)
+    .by = c(stufe, kasse, geschlecht, alter)
   ) |>
   pivot_wider(
-    names_from = alter,
+    names_from = c(geschlecht, alter),
     values_from = median_chf,
     names_sort = TRUE
   ) |>
@@ -181,9 +194,9 @@ vergleich_kpt |>
     n = n(),
     median_index_kpt = median(index_kpt),
     anteil_guenstiger = mean(index_kpt < 100),
-    .by = c(stufe, kasse)
+    .by = c(stufe, kasse, geschlecht)
   ) |>
-  arrange(stufe, median_index_kpt) |>
+  arrange(stufe, geschlecht, median_index_kpt) |>
   print(n = Inf)
 
 praemien_2027 |>
