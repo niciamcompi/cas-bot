@@ -1,0 +1,19 @@
+kasse,produkt,stufe,kpt_referenz,alter,praemie_monat_chf,praemie_kpt,differenz_chf,index_kpt
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,30,108.6,64.7,43.9,167.9
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,45,138,124.3,13.7,111
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,60,312.6,219.5,93.1,142.4
+SWICA,Hospita Privat,privat,Spital Privat,30,198.6,76.1,122.5,261
+SWICA,Hospita Privat,privat,Spital Privat,45,252.4,165.5,86.9,152.5
+SWICA,Hospita Privat,privat,Spital Privat,60,571.7,293,278.7,195.1
+Sanitas,Hospital Extra Liberty,halbprivat,Spital Halbprivat,30,56.95,64.7,-7.75,88
+Sanitas,Hospital Extra Liberty,halbprivat,Spital Halbprivat,45,80.95,124.3,-43.35,65.1
+Sanitas,Hospital Extra Liberty,halbprivat,Spital Halbprivat,60,179.95,219.5,-39.55,82
+Sanitas,Hospital Top Liberty,privat,Spital Privat,30,76.4,76.1,0.3,100.4
+Sanitas,Hospital Top Liberty,privat,Spital Privat,45,118.4,165.5,-47.1,71.5
+Sanitas,Hospital Top Liberty,privat,Spital Privat,60,286.8,293,-6.2,97.9
+Visana,Spital Halbprivat,halbprivat,Spital Halbprivat,30,98.15,64.7,33.45,151.7
+Visana,Spital Halbprivat,halbprivat,Spital Halbprivat,45,99.55,124.3,-24.75,80.1
+Visana,Spital Halbprivat,halbprivat,Spital Halbprivat,60,197.95,219.5,-21.55,90.2
+Visana,Spital Privat Europa,privat,Spital Privat,30,149.35,76.1,73.25,196.3
+Visana,Spital Privat Europa,privat,Spital Privat,45,180.7,165.5,15.2,109.2
+Visana,Spital Privat Europa,privat,Spital Privat,60,414.8,293,121.8,141.6
