@@ -1,0 +1,787 @@
+kasse,produkt,stufe,kpt_referenz,kanton,plz,geschlecht,alter,praemie_monat_chf,praemie_kpt,differenz_chf,index_kpt
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,BE,3011,Frau,26,5.7,2.8,2.9,203.6
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,BE,3011,Frau,38,5.7,4.6,1.1,123.9
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,BE,3011,Mann,26,5.7,2.8,2.9,203.6
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,BE,3011,Mann,38,5.7,4.6,1.1,123.9
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,BS,4051,Frau,26,5.7,1.8,3.9,316.7
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,BS,4051,Frau,38,5.7,2.9,2.8,196.6
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,BS,4051,Mann,26,5.7,1.8,3.9,316.7
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,BS,4051,Mann,38,5.7,2.9,2.8,196.6
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,GE,1201,Frau,26,5.7,2.2,3.5,259.1
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,GE,1201,Frau,38,5.7,3.5,2.2,162.9
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,GE,1201,Mann,26,5.7,2.2,3.5,259.1
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,GE,1201,Mann,38,5.7,3.5,2.2,162.9
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,VD,1003,Frau,26,5.7,1.8,3.9,316.7
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,VD,1003,Frau,38,5.7,2.9,2.8,196.6
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,VD,1003,Mann,26,5.7,1.8,3.9,316.7
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,VD,1003,Mann,38,5.7,2.9,2.8,196.6
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,ZG,6300,Frau,26,5.7,1.8,3.9,316.7
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,ZG,6300,Frau,38,5.7,2.9,2.8,196.6
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,ZG,6300,Mann,26,5.7,1.8,3.9,316.7
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,ZG,6300,Mann,38,5.7,2.9,2.8,196.6
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,ZH,8001,Frau,26,5.7,1.8,3.9,316.7
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,ZH,8001,Frau,38,5.7,2.9,2.8,196.6
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,ZH,8001,Mann,26,5.7,1.8,3.9,316.7
+Aquilana,Spitalpflege Allgemein (SV/A),allgemein,Spital Allgemein,ZH,8001,Mann,38,5.7,2.9,2.8,196.6
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,BE,3011,Frau,26,74.9,80.7,-5.8,92.8
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,BE,3011,Frau,38,74.9,117.3,-42.4,63.9
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,BE,3011,Mann,26,74.9,51.5,23.4,145.4
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,BE,3011,Mann,38,74.9,93.4,-18.5,80.2
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,BS,4051,Frau,26,74.9,97.1,-22.2,77.1
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,BS,4051,Frau,38,74.9,141.8,-66.9,52.8
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,BS,4051,Mann,26,74.9,61.7,13.2,121.4
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,BS,4051,Mann,38,74.9,112.5,-37.6,66.6
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,GE,1201,Frau,26,74.9,123.3,-48.4,60.7
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,GE,1201,Frau,38,74.9,190.2,-115.3,39.4
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,GE,1201,Mann,26,74.9,77,-2.1,97.3
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,GE,1201,Mann,38,74.9,142.3,-67.4,52.6
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,VD,1003,Frau,26,74.9,118.9,-44,63
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,VD,1003,Frau,38,74.9,183.6,-108.7,40.8
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,VD,1003,Mann,26,74.9,74.1,0.8,101.1
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,VD,1003,Mann,38,74.9,137.6,-62.7,54.4
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,ZG,6300,Frau,26,74.9,59.7,15.2,125.5
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,ZG,6300,Frau,38,74.9,86.7,-11.8,86.4
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,ZG,6300,Mann,26,74.9,38,36.9,197.1
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,ZG,6300,Mann,38,74.9,69.2,5.7,108.2
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,ZH,8001,Frau,26,74.9,102,-27.1,73.4
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,ZH,8001,Frau,38,74.9,148.9,-74,50.3
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,ZH,8001,Mann,26,74.9,64.7,10.2,115.8
+Aquilana,Spitalpflege Halbprivat (SV/HP),halbprivat,Spital Halbprivat,ZH,8001,Mann,38,74.9,118.2,-43.3,63.4
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,BE,3011,Frau,26,141.9,124.2,17.7,114.3
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,BE,3011,Frau,38,141.9,192,-50.1,73.9
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,BE,3011,Mann,26,141.9,77.7,64.2,182.6
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,BE,3011,Mann,38,141.9,143.5,-1.6,98.9
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,BS,4051,Frau,26,141.9,126.3,15.6,112.4
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,BS,4051,Frau,38,141.9,195.5,-53.6,72.6
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,BS,4051,Mann,26,141.9,79.1,62.8,179.4
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,BS,4051,Mann,38,141.9,146.2,-4.3,97.1
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,GE,1201,Frau,26,141.9,127.8,14.1,111
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,GE,1201,Frau,38,141.9,197.9,-56,71.7
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,GE,1201,Mann,26,141.9,79.9,62,177.6
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,GE,1201,Mann,38,141.9,147.8,-5.9,96
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,VD,1003,Frau,26,141.9,121.7,20.2,116.6
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,VD,1003,Frau,38,141.9,188.4,-46.5,75.3
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,VD,1003,Mann,26,141.9,76.1,65.8,186.5
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,VD,1003,Mann,38,141.9,140.8,1.1,100.8
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,ZG,6300,Frau,26,141.9,125.4,16.5,113.2
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,ZG,6300,Frau,38,141.9,193.9,-52,73.2
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,ZG,6300,Mann,26,141.9,78.5,63.4,180.8
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,ZG,6300,Mann,38,141.9,145,-3.1,97.9
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,ZH,8001,Frau,26,141.9,121.7,20.2,116.6
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,ZH,8001,Frau,38,141.9,188.4,-46.5,75.3
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,ZH,8001,Mann,26,141.9,76.1,65.8,186.5
+Aquilana,Spitalpflege Privat (SV/P),privat,Spital Privat,ZH,8001,Mann,38,141.9,140.8,1.1,100.8
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,BE,3011,Frau,26,18.1,38.9,-20.8,46.5
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,BE,3011,Frau,38,26.2,49.9,-23.7,52.5
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,BE,3011,Frau,53,27.8,54.9,-27.1,50.6
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,BE,3011,Mann,26,13.9,38.9,-25,35.7
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,BE,3011,Mann,38,18.1,49.9,-31.8,36.3
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,BE,3011,Mann,53,27.8,54.9,-27.1,50.6
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,BS,4051,Frau,26,21.7,44.9,-23.2,48.3
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,BS,4051,Frau,38,31.4,57.9,-26.5,54.2
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,BS,4051,Frau,53,33.4,63.9,-30.5,52.3
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,BS,4051,Mann,26,16.7,44.9,-28.2,37.2
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,BS,4051,Mann,38,21.7,57.9,-36.2,37.5
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,BS,4051,Mann,53,33.4,63.9,-30.5,52.3
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,GE,1201,Frau,26,25.3,52.9,-27.6,47.8
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,GE,1201,Frau,38,36.7,67.9,-31.2,54.1
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,GE,1201,Frau,53,38.9,74.9,-36,51.9
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,GE,1201,Mann,26,19.5,52.9,-33.4,36.9
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,GE,1201,Mann,38,25.3,67.9,-42.6,37.3
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,GE,1201,Mann,53,38.9,74.9,-36,51.9
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,VD,1003,Frau,26,25.3,52.9,-27.6,47.8
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,VD,1003,Frau,38,36.7,67.9,-31.2,54.1
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,VD,1003,Frau,53,38.9,74.9,-36,51.9
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,VD,1003,Mann,26,19.5,52.9,-33.4,36.9
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,VD,1003,Mann,38,25.3,67.9,-42.6,37.3
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,VD,1003,Mann,53,38.9,74.9,-36,51.9
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,ZG,6300,Frau,26,18.1,38.9,-20.8,46.5
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,ZG,6300,Frau,38,26.2,49.9,-23.7,52.5
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,ZG,6300,Frau,53,27.8,54.9,-27.1,50.6
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,ZG,6300,Mann,26,13.9,38.9,-25,35.7
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,ZG,6300,Mann,38,18.1,49.9,-31.8,36.3
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,ZG,6300,Mann,53,27.8,54.9,-27.1,50.6
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,ZH,8001,Frau,26,25.3,52.9,-27.6,47.8
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,ZH,8001,Frau,38,36.7,67.9,-31.2,54.1
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,ZH,8001,Frau,53,38.9,74.9,-36,51.9
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,ZH,8001,Mann,26,19.5,52.9,-33.4,36.9
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,ZH,8001,Mann,38,25.3,67.9,-42.6,37.3
+CSS,Spitalversicherung myFlex Economy,flexibel,Spital Flex Top,ZH,8001,Mann,53,38.9,74.9,-36,51.9
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,BE,3011,Frau,26,71,80.7,-9.7,88
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,BE,3011,Frau,38,103.2,117.3,-14.1,88
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,BE,3011,Mann,26,54.6,51.5,3.1,106
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,BE,3011,Mann,38,71,93.4,-22.4,76
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,BS,4051,Frau,26,85.2,97.1,-11.9,87.7
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,BS,4051,Frau,38,123.8,141.8,-18,87.3
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,BS,4051,Mann,26,65.5,61.7,3.8,106.2
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,BS,4051,Mann,38,85.2,112.5,-27.3,75.7
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,GE,1201,Frau,26,99.4,123.3,-23.9,80.6
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,GE,1201,Frau,38,144.5,190.2,-45.7,76
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,GE,1201,Mann,26,76.4,77,-0.6,99.2
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,GE,1201,Mann,38,99.4,142.3,-42.9,69.9
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,VD,1003,Frau,26,99.4,118.9,-19.5,83.6
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,VD,1003,Frau,38,144.5,183.6,-39.1,78.7
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,VD,1003,Mann,26,76.4,74.1,2.3,103.1
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,VD,1003,Mann,38,99.4,137.6,-38.2,72.2
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,ZG,6300,Frau,26,71,59.7,11.3,118.9
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,ZG,6300,Frau,38,103.2,86.7,16.5,119
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,ZG,6300,Mann,26,54.6,38,16.6,143.7
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,ZG,6300,Mann,38,71,69.2,1.8,102.6
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,ZH,8001,Frau,26,99.4,102,-2.6,97.5
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,ZH,8001,Frau,38,144.5,148.9,-4.4,97
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,ZH,8001,Mann,26,76.4,64.7,11.7,118.1
+CSS,Spitalversicherung myFlex Balance,halbprivat,Spital Halbprivat,ZH,8001,Mann,38,99.4,118.2,-18.8,84.1
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,BE,3011,Frau,26,141.1,124.2,16.9,113.6
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,BE,3011,Frau,38,205.1,192,13.1,106.8
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,BE,3011,Mann,26,108.5,77.7,30.8,139.6
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,BE,3011,Mann,38,141.1,143.5,-2.4,98.3
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,BS,4051,Frau,26,169.3,126.3,43,134
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,BS,4051,Frau,38,246.1,195.5,50.6,125.9
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,BS,4051,Mann,26,130.2,79.1,51.1,164.6
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,BS,4051,Mann,38,169.3,146.2,23.1,115.8
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,GE,1201,Frau,26,197.5,127.8,69.7,154.5
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,GE,1201,Frau,38,287.1,197.9,89.2,145.1
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,GE,1201,Mann,26,151.9,79.9,72,190.1
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,GE,1201,Mann,38,197.5,147.8,49.7,133.6
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,VD,1003,Frau,26,197.5,121.7,75.8,162.3
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,VD,1003,Frau,38,287.1,188.4,98.7,152.4
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,VD,1003,Mann,26,151.9,76.1,75.8,199.6
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,VD,1003,Mann,38,197.5,140.8,56.7,140.3
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,ZG,6300,Frau,26,141.1,125.4,15.7,112.5
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,ZG,6300,Frau,38,205.1,193.9,11.2,105.8
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,ZG,6300,Mann,26,108.5,78.5,30,138.2
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,ZG,6300,Mann,38,141.1,145,-3.9,97.3
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,ZH,8001,Frau,26,197.5,121.7,75.8,162.3
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,ZH,8001,Frau,38,287.1,188.4,98.7,152.4
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,ZH,8001,Mann,26,151.9,76.1,75.8,199.6
+CSS,Spitalversicherung myFlex Premium,privat,Spital Privat,ZH,8001,Mann,38,197.5,140.8,56.7,140.3
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,BE,3011,Frau,26,4.5,2.8,1.7,160.7
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,BE,3011,Frau,38,5.6,4.6,1,121.7
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,BE,3011,Mann,26,4.5,2.8,1.7,160.7
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,BE,3011,Mann,38,5.6,4.6,1,121.7
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,BS,4051,Frau,26,4.5,1.8,2.7,250
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,BS,4051,Frau,38,5.6,2.9,2.7,193.1
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,BS,4051,Mann,26,4.5,1.8,2.7,250
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,BS,4051,Mann,38,5.6,2.9,2.7,193.1
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,GE,1201,Frau,26,4,2.2,1.8,181.8
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,GE,1201,Frau,38,5,3.5,1.5,142.9
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,GE,1201,Mann,26,4,2.2,1.8,181.8
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,GE,1201,Mann,38,5,3.5,1.5,142.9
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,VD,1003,Frau,26,4,1.8,2.2,222.2
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,VD,1003,Frau,38,5,2.9,2.1,172.4
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,VD,1003,Mann,26,4,1.8,2.2,222.2
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,VD,1003,Mann,38,5,2.9,2.1,172.4
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,ZG,6300,Frau,26,4.8,1.8,3,266.7
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,ZG,6300,Frau,38,6,2.9,3.1,206.9
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,ZG,6300,Mann,26,4.8,1.8,3,266.7
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,ZG,6300,Mann,38,6,2.9,3.1,206.9
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,ZH,8001,Frau,26,4.5,1.8,2.7,250
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,ZH,8001,Frau,38,5.6,2.9,2.7,193.1
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,ZH,8001,Mann,26,4.5,1.8,2.7,250
+Concordia,Spitalversicherung ALLGEMEIN,allgemein,Spital Allgemein,ZH,8001,Mann,38,5.6,2.9,2.7,193.1
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,BE,3011,Frau,26,18,38.9,-20.9,46.3
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,BE,3011,Frau,38,25.2,49.9,-24.7,50.5
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,BE,3011,Frau,53,53.4,54.9,-1.5,97.3
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,BE,3011,Mann,26,18,38.9,-20.9,46.3
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,BE,3011,Mann,38,25.2,49.9,-24.7,50.5
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,BE,3011,Mann,53,53.4,54.9,-1.5,97.3
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,BS,4051,Frau,26,18,44.9,-26.9,40.1
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,BS,4051,Frau,38,25.2,57.9,-32.7,43.5
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,BS,4051,Frau,53,53.4,63.9,-10.5,83.6
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,BS,4051,Mann,26,18,44.9,-26.9,40.1
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,BS,4051,Mann,38,25.2,57.9,-32.7,43.5
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,BS,4051,Mann,53,53.4,63.9,-10.5,83.6
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,GE,1201,Frau,26,18,52.9,-34.9,34
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,GE,1201,Frau,38,25.2,67.9,-42.7,37.1
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,GE,1201,Frau,53,53.4,74.9,-21.5,71.3
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,GE,1201,Mann,26,18,52.9,-34.9,34
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,GE,1201,Mann,38,25.2,67.9,-42.7,37.1
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,GE,1201,Mann,53,53.4,74.9,-21.5,71.3
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,VD,1003,Frau,26,18,52.9,-34.9,34
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,VD,1003,Frau,38,25.2,67.9,-42.7,37.1
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,VD,1003,Frau,53,53.4,74.9,-21.5,71.3
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,VD,1003,Mann,26,18,52.9,-34.9,34
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,VD,1003,Mann,38,25.2,67.9,-42.7,37.1
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,VD,1003,Mann,53,53.4,74.9,-21.5,71.3
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,ZG,6300,Frau,26,18,38.9,-20.9,46.3
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,ZG,6300,Frau,38,25.2,49.9,-24.7,50.5
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,ZG,6300,Frau,53,53.4,54.9,-1.5,97.3
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,ZG,6300,Mann,26,18,38.9,-20.9,46.3
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,ZG,6300,Mann,38,25.2,49.9,-24.7,50.5
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,ZG,6300,Mann,53,53.4,54.9,-1.5,97.3
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,ZH,8001,Frau,26,18,52.9,-34.9,34
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,ZH,8001,Frau,38,25.2,67.9,-42.7,37.1
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,ZH,8001,Frau,53,53.4,74.9,-21.5,71.3
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,ZH,8001,Mann,26,18,52.9,-34.9,34
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,ZH,8001,Mann,38,25.2,67.9,-42.7,37.1
+Concordia,Spitalversicherung LIBERO,flexibel,Spital Flex Top,ZH,8001,Mann,53,53.4,74.9,-21.5,71.3
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,BE,3011,Frau,26,64,80.7,-16.7,79.3
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,BE,3011,Frau,38,72,117.3,-45.3,61.4
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,BE,3011,Mann,26,64,51.5,12.5,124.3
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,BE,3011,Mann,38,72,93.4,-21.4,77.1
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,BS,4051,Frau,26,64,97.1,-33.1,65.9
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,BS,4051,Frau,38,72,141.8,-69.8,50.8
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,BS,4051,Mann,26,64,61.7,2.3,103.7
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,BS,4051,Mann,38,72,112.5,-40.5,64
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,GE,1201,Frau,26,78.7,123.3,-44.6,63.8
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,GE,1201,Frau,38,88.5,190.2,-101.7,46.5
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,GE,1201,Mann,26,78.7,77,1.7,102.2
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,GE,1201,Mann,38,88.5,142.3,-53.8,62.2
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,VD,1003,Frau,26,68.9,118.9,-50,57.9
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,VD,1003,Frau,38,77.5,183.6,-106.1,42.2
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,VD,1003,Mann,26,68.9,74.1,-5.2,93
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,VD,1003,Mann,38,77.5,137.6,-60.1,56.3
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,ZG,6300,Frau,26,64,59.7,4.3,107.2
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,ZG,6300,Frau,38,72,86.7,-14.7,83
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,ZG,6300,Mann,26,64,38,26,168.4
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,ZG,6300,Mann,38,72,69.2,2.8,104
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,ZH,8001,Frau,26,68.9,102,-33.1,67.5
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,ZH,8001,Frau,38,77.5,148.9,-71.4,52
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,ZH,8001,Mann,26,68.9,64.7,4.2,106.5
+Concordia,Spitalversicherung HALBPRIVAT,halbprivat,Spital Halbprivat,ZH,8001,Mann,38,77.5,118.2,-40.7,65.6
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,BE,3011,Frau,26,107.3,124.2,-16.9,86.4
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,BE,3011,Frau,38,134.1,192,-57.9,69.8
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,BE,3011,Mann,26,107.3,77.7,29.6,138.1
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,BE,3011,Mann,38,134.1,143.5,-9.4,93.4
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,BS,4051,Frau,26,118,126.3,-8.3,93.4
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,BS,4051,Frau,38,147.5,195.5,-48,75.4
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,BS,4051,Mann,26,118,79.1,38.9,149.2
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,BS,4051,Mann,38,147.5,146.2,1.3,100.9
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,GE,1201,Frau,26,125.1,127.8,-2.7,97.9
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,GE,1201,Frau,38,156.4,197.9,-41.5,79
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,GE,1201,Mann,26,125.1,79.9,45.2,156.6
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,GE,1201,Mann,38,156.4,147.8,8.6,105.8
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,VD,1003,Frau,26,118,121.7,-3.7,97
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,VD,1003,Frau,38,147.5,188.4,-40.9,78.3
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,VD,1003,Mann,26,118,76.1,41.9,155.1
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,VD,1003,Mann,38,147.5,140.8,6.7,104.8
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,ZG,6300,Frau,26,107.3,125.4,-18.1,85.6
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,ZG,6300,Frau,38,134.1,193.9,-59.8,69.2
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,ZG,6300,Mann,26,107.3,78.5,28.8,136.7
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,ZG,6300,Mann,38,134.1,145,-10.9,92.5
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,ZH,8001,Frau,26,125.1,121.7,3.4,102.8
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,ZH,8001,Frau,38,156.4,188.4,-32,83
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,ZH,8001,Mann,26,125.1,76.1,49,164.4
+Concordia,Spitalversicherung PRIVAT,privat,Spital Privat,ZH,8001,Mann,38,156.4,140.8,15.6,111.1
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,BE,3011,Frau,26,2.45,2.8,-0.35,87.5
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,BE,3011,Frau,38,2.55,4.6,-2.05,55.4
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,BE,3011,Mann,26,2.45,2.8,-0.35,87.5
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,BE,3011,Mann,38,2.55,4.6,-2.05,55.4
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,BS,4051,Frau,26,3.4,1.8,1.6,188.9
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,BS,4051,Frau,38,3.45,2.9,0.55,119
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,BS,4051,Mann,26,3.4,1.8,1.6,188.9
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,BS,4051,Mann,38,3.45,2.9,0.55,119
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,GE,1201,Frau,26,2.45,2.2,0.25,111.4
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,GE,1201,Frau,38,2.55,3.5,-0.95,72.9
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,GE,1201,Mann,26,2.45,2.2,0.25,111.4
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,GE,1201,Mann,38,2.55,3.5,-0.95,72.9
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,VD,1003,Frau,26,2.45,1.8,0.65,136.1
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,VD,1003,Frau,38,2.55,2.9,-0.35,87.9
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,VD,1003,Mann,26,2.45,1.8,0.65,136.1
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,VD,1003,Mann,38,2.55,2.9,-0.35,87.9
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,ZG,6300,Frau,26,4.5,1.8,2.7,250
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,ZG,6300,Frau,38,4.55,2.9,1.65,156.9
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,ZG,6300,Mann,26,4.5,1.8,2.7,250
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,ZG,6300,Mann,38,4.55,2.9,1.65,156.9
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,ZH,8001,Frau,26,2.9,1.8,1.1,161.1
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,ZH,8001,Frau,38,3,2.9,0.1,103.4
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,ZH,8001,Mann,26,2.9,1.8,1.1,161.1
+Helsana,HOSPITAL ECO,allgemein,Spital Allgemein,ZH,8001,Mann,38,3,2.9,0.1,103.4
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,BE,3011,Frau,26,61,38.9,22.1,156.8
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,BE,3011,Frau,38,79.5,49.9,29.6,159.3
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,BE,3011,Frau,53,141,54.9,86.1,256.8
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,BE,3011,Mann,26,48.3,38.9,9.4,124.2
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,BE,3011,Mann,38,49.7,49.9,-0.2,99.6
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,BE,3011,Mann,53,90.5,54.9,35.6,164.8
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,BS,4051,Frau,26,42.8,44.9,-2.1,95.3
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,BS,4051,Frau,38,54.8,57.9,-3.1,94.6
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,BS,4051,Frau,53,96.1,63.9,32.2,150.4
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,BS,4051,Mann,26,34.7,44.9,-10.2,77.3
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,BS,4051,Mann,38,35.6,57.9,-22.3,61.5
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,BS,4051,Mann,53,63.6,63.9,-0.3,99.5
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,GE,1201,Frau,26,52,52.9,-0.9,98.3
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,GE,1201,Frau,38,67.3,67.9,-0.6,99.1
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,GE,1201,Frau,53,118.6,74.9,43.7,158.3
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,GE,1201,Mann,26,41.4,52.9,-11.5,78.3
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,GE,1201,Mann,38,42.7,67.9,-25.2,62.9
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,GE,1201,Mann,53,77.1,74.9,2.2,102.9
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,VD,1003,Frau,26,52,52.9,-0.9,98.3
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,VD,1003,Frau,38,67.3,67.9,-0.6,99.1
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,VD,1003,Frau,53,118.6,74.9,43.7,158.3
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,VD,1003,Mann,26,41.4,52.9,-11.5,78.3
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,VD,1003,Mann,38,42.7,67.9,-25.2,62.9
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,VD,1003,Mann,53,77.1,74.9,2.2,102.9
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,ZG,6300,Frau,26,52,38.9,13.1,133.7
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,ZG,6300,Frau,38,67.3,49.9,17.4,134.9
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,ZG,6300,Frau,53,118.6,54.9,63.7,216
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,ZG,6300,Mann,26,41.4,38.9,2.5,106.4
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,ZG,6300,Mann,38,42.7,49.9,-7.2,85.6
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,ZG,6300,Mann,53,77.1,54.9,22.2,140.4
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,ZH,8001,Frau,26,52,52.9,-0.9,98.3
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,ZH,8001,Frau,38,67.3,67.9,-0.6,99.1
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,ZH,8001,Frau,53,118.6,74.9,43.7,158.3
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,ZH,8001,Mann,26,41.4,52.9,-11.5,78.3
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,ZH,8001,Mann,38,42.7,67.9,-25.2,62.9
+Helsana,HOSPITAL FLEX,flexibel,Spital Flex Top,ZH,8001,Mann,53,77.1,74.9,2.2,102.9
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,BE,3011,Frau,26,78.4,80.7,-2.3,97.1
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,BE,3011,Frau,38,78.4,117.3,-38.9,66.8
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,BE,3011,Mann,26,39.2,51.5,-12.3,76.1
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,BE,3011,Mann,38,43.1,93.4,-50.3,46.1
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,BS,4051,Frau,26,97,97.1,-0.1,99.9
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,BS,4051,Frau,38,97,141.8,-44.8,68.4
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,BS,4051,Mann,26,48.5,61.7,-13.2,78.6
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,BS,4051,Mann,38,53.35,112.5,-59.15,47.4
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,GE,1201,Frau,26,159.75,123.3,36.45,129.6
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,GE,1201,Frau,38,159.75,190.2,-30.45,84
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,GE,1201,Mann,26,79.85,77,2.85,103.7
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,GE,1201,Mann,38,87.85,142.3,-54.45,61.7
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,VD,1003,Frau,26,123.5,118.9,4.6,103.9
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,VD,1003,Frau,38,123.5,183.6,-60.1,67.3
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,VD,1003,Mann,26,61.75,74.1,-12.35,83.3
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,VD,1003,Mann,38,67.9,137.6,-69.7,49.3
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Frau,26,78.4,59.7,18.7,131.3
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Frau,38,78.4,86.7,-8.3,90.4
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Mann,26,39.2,38,1.2,103.2
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Mann,38,43.1,69.2,-26.1,62.3
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Frau,26,110.75,102,8.75,108.6
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Frau,38,110.75,148.9,-38.15,74.4
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Mann,26,55.35,64.7,-9.35,85.5
+Helsana,HOSPITAL Halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Mann,38,60.9,118.2,-57.3,51.5
+Helsana,HOSPITAL Privat,privat,Spital Privat,BE,3011,Frau,26,122.9,124.2,-1.3,99
+Helsana,HOSPITAL Privat,privat,Spital Privat,BE,3011,Frau,38,122.9,192,-69.1,64
+Helsana,HOSPITAL Privat,privat,Spital Privat,BE,3011,Mann,26,61.45,77.7,-16.25,79.1
+Helsana,HOSPITAL Privat,privat,Spital Privat,BE,3011,Mann,38,67.6,143.5,-75.9,47.1
+Helsana,HOSPITAL Privat,privat,Spital Privat,BS,4051,Frau,26,168.75,126.3,42.45,133.6
+Helsana,HOSPITAL Privat,privat,Spital Privat,BS,4051,Frau,38,168.75,195.5,-26.75,86.3
+Helsana,HOSPITAL Privat,privat,Spital Privat,BS,4051,Mann,26,84.4,79.1,5.3,106.7
+Helsana,HOSPITAL Privat,privat,Spital Privat,BS,4051,Mann,38,92.8,146.2,-53.4,63.5
+Helsana,HOSPITAL Privat,privat,Spital Privat,GE,1201,Frau,26,238,127.8,110.2,186.2
+Helsana,HOSPITAL Privat,privat,Spital Privat,GE,1201,Frau,38,238,197.9,40.1,120.3
+Helsana,HOSPITAL Privat,privat,Spital Privat,GE,1201,Mann,26,119,79.9,39.1,148.9
+Helsana,HOSPITAL Privat,privat,Spital Privat,GE,1201,Mann,38,130.9,147.8,-16.9,88.6
+Helsana,HOSPITAL Privat,privat,Spital Privat,VD,1003,Frau,26,150.75,121.7,29.05,123.9
+Helsana,HOSPITAL Privat,privat,Spital Privat,VD,1003,Frau,38,150.75,188.4,-37.65,80
+Helsana,HOSPITAL Privat,privat,Spital Privat,VD,1003,Mann,26,75.4,76.1,-0.7,99.1
+Helsana,HOSPITAL Privat,privat,Spital Privat,VD,1003,Mann,38,82.9,140.8,-57.9,58.9
+Helsana,HOSPITAL Privat,privat,Spital Privat,ZG,6300,Frau,26,122.9,125.4,-2.5,98
+Helsana,HOSPITAL Privat,privat,Spital Privat,ZG,6300,Frau,38,122.9,193.9,-71,63.4
+Helsana,HOSPITAL Privat,privat,Spital Privat,ZG,6300,Mann,26,61.45,78.5,-17.05,78.3
+Helsana,HOSPITAL Privat,privat,Spital Privat,ZG,6300,Mann,38,67.6,145,-77.4,46.6
+Helsana,HOSPITAL Privat,privat,Spital Privat,ZH,8001,Frau,26,201.55,121.7,79.85,165.6
+Helsana,HOSPITAL Privat,privat,Spital Privat,ZH,8001,Frau,38,201.55,188.4,13.15,107
+Helsana,HOSPITAL Privat,privat,Spital Privat,ZH,8001,Mann,26,100.8,76.1,24.7,132.5
+Helsana,HOSPITAL Privat,privat,Spital Privat,ZH,8001,Mann,38,110.85,140.8,-29.95,78.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,BE,3011,Frau,26,3.8,2.8,1,135.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,BE,3011,Frau,38,4.4,4.6,-0.2,95.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,BE,3011,Mann,26,3.8,2.8,1,135.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,BE,3011,Mann,38,4.4,4.6,-0.2,95.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,BS,4051,Frau,26,4.5,1.8,2.7,250
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,BS,4051,Frau,38,5.2,2.9,2.3,179.3
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,BS,4051,Mann,26,4.5,1.8,2.7,250
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,BS,4051,Mann,38,5.2,2.9,2.3,179.3
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,GE,1201,Frau,26,3.8,2.2,1.6,172.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,GE,1201,Frau,38,4.4,3.5,0.9,125.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,GE,1201,Mann,26,3.8,2.2,1.6,172.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,GE,1201,Mann,38,4.4,3.5,0.9,125.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,VD,1003,Frau,26,3.8,1.8,2,211.1
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,VD,1003,Frau,38,4.4,2.9,1.5,151.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,VD,1003,Mann,26,3.8,1.8,2,211.1
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,VD,1003,Mann,38,4.4,2.9,1.5,151.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,ZG,6300,Frau,26,3.9,1.8,2.1,216.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,ZG,6300,Frau,38,4.4,2.9,1.5,151.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,ZG,6300,Mann,26,3.9,1.8,2.1,216.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,ZG,6300,Mann,38,4.4,2.9,1.5,151.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,ZH,8001,Frau,26,3.8,1.8,2,211.1
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,ZH,8001,Frau,38,4.4,2.9,1.5,151.7
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,ZH,8001,Mann,26,3.8,1.8,2,211.1
+SWICA,Hospita Allgemein,allgemein,Spital Allgemein,ZH,8001,Mann,38,4.4,2.9,1.5,151.7
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,BE,3011,Frau,26,27.2,38.9,-11.7,69.9
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,BE,3011,Frau,38,30.9,49.9,-19,61.9
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,BE,3011,Frau,53,69.8,54.9,14.9,127.1
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,BE,3011,Mann,26,27.2,38.9,-11.7,69.9
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,BE,3011,Mann,38,30.9,49.9,-19,61.9
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,BE,3011,Mann,53,69.8,54.9,14.9,127.1
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,BS,4051,Frau,26,40.4,44.9,-4.5,90
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,BS,4051,Frau,38,45.9,57.9,-12,79.3
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,BS,4051,Frau,53,103.9,63.9,40,162.6
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,BS,4051,Mann,26,40.4,44.9,-4.5,90
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,BS,4051,Mann,38,45.9,57.9,-12,79.3
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,BS,4051,Mann,53,103.9,63.9,40,162.6
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,GE,1201,Frau,26,56.2,52.9,3.3,106.2
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,GE,1201,Frau,38,63.7,67.9,-4.2,93.8
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,GE,1201,Frau,53,144.2,74.9,69.3,192.5
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,GE,1201,Mann,26,56.2,52.9,3.3,106.2
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,GE,1201,Mann,38,63.7,67.9,-4.2,93.8
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,GE,1201,Mann,53,144.2,74.9,69.3,192.5
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,VD,1003,Frau,26,45.1,52.9,-7.8,85.3
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,VD,1003,Frau,38,51.3,67.9,-16.6,75.6
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,VD,1003,Frau,53,116,74.9,41.1,154.9
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,VD,1003,Mann,26,45.1,52.9,-7.8,85.3
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,VD,1003,Mann,38,51.3,67.9,-16.6,75.6
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,VD,1003,Mann,53,116,74.9,41.1,154.9
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,ZG,6300,Frau,26,33.9,38.9,-5,87.1
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,ZG,6300,Frau,38,38.5,49.9,-11.4,77.2
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,ZG,6300,Frau,53,87,54.9,32.1,158.5
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,ZG,6300,Mann,26,33.9,38.9,-5,87.1
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,ZG,6300,Mann,38,38.5,49.9,-11.4,77.2
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,ZG,6300,Mann,53,87,54.9,32.1,158.5
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,ZH,8001,Frau,26,36.6,52.9,-16.3,69.2
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,ZH,8001,Frau,38,41.5,67.9,-26.4,61.1
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,ZH,8001,Frau,53,93.9,74.9,19,125.4
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,ZH,8001,Mann,26,36.6,52.9,-16.3,69.2
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,ZH,8001,Mann,38,41.5,67.9,-26.4,61.1
+SWICA,Hospita Flex Halbprivat,flexibel,Spital Flex Top,ZH,8001,Mann,53,93.9,74.9,19,125.4
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,BE,3011,Frau,26,34.4,38.9,-4.5,88.4
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,BE,3011,Frau,38,39.1,49.9,-10.8,78.4
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,BE,3011,Frau,53,88.5,54.9,33.6,161.2
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,BE,3011,Mann,26,34.4,38.9,-4.5,88.4
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,BE,3011,Mann,38,39.1,49.9,-10.8,78.4
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,BE,3011,Mann,53,88.5,54.9,33.6,161.2
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,BS,4051,Frau,26,57.2,44.9,12.3,127.4
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,BS,4051,Frau,38,65,57.9,7.1,112.3
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,BS,4051,Frau,53,147.1,63.9,83.2,230.2
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,BS,4051,Mann,26,57.2,44.9,12.3,127.4
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,BS,4051,Mann,38,65,57.9,7.1,112.3
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,BS,4051,Mann,53,147.1,63.9,83.2,230.2
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,GE,1201,Frau,26,58.9,52.9,6,111.3
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,GE,1201,Frau,38,66.9,67.9,-1,98.5
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,GE,1201,Frau,53,151.3,74.9,76.4,202
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,GE,1201,Mann,26,58.9,52.9,6,111.3
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,GE,1201,Mann,38,66.9,67.9,-1,98.5
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,GE,1201,Mann,53,151.3,74.9,76.4,202
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,VD,1003,Frau,26,53.3,52.9,0.4,100.8
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,VD,1003,Frau,38,60.5,67.9,-7.4,89.1
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,VD,1003,Frau,53,137,74.9,62.1,182.9
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,VD,1003,Mann,26,53.3,52.9,0.4,100.8
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,VD,1003,Mann,38,60.5,67.9,-7.4,89.1
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,VD,1003,Mann,53,137,74.9,62.1,182.9
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,ZG,6300,Frau,26,45.5,38.9,6.6,117
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,ZG,6300,Frau,38,51.7,49.9,1.8,103.6
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,ZG,6300,Frau,53,116.8,54.9,61.9,212.8
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,ZG,6300,Mann,26,45.5,38.9,6.6,117
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,ZG,6300,Mann,38,51.7,49.9,1.8,103.6
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,ZG,6300,Mann,53,116.8,54.9,61.9,212.8
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,ZH,8001,Frau,26,58.6,52.9,5.7,110.8
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,ZH,8001,Frau,38,66.5,67.9,-1.4,97.9
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,ZH,8001,Frau,53,150.4,74.9,75.5,200.8
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,ZH,8001,Mann,26,58.6,52.9,5.7,110.8
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,ZH,8001,Mann,38,66.5,67.9,-1.4,97.9
+SWICA,Hospita Flex Privat,flexibel,Spital Flex Top,ZH,8001,Mann,53,150.4,74.9,75.5,200.8
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,BE,3011,Frau,26,67.3,80.7,-13.4,83.4
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,BE,3011,Frau,38,76.4,117.3,-40.9,65.1
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,BE,3011,Mann,26,67.3,51.5,15.8,130.7
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,BE,3011,Mann,38,76.4,93.4,-17,81.8
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,BS,4051,Frau,26,100.1,97.1,3,103.1
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,BS,4051,Frau,38,113.6,141.8,-28.2,80.1
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,BS,4051,Mann,26,100.1,61.7,38.4,162.2
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,BS,4051,Mann,38,113.6,112.5,1.1,101
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,GE,1201,Frau,26,139,123.3,15.7,112.7
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,GE,1201,Frau,38,157.7,190.2,-32.5,82.9
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,GE,1201,Mann,26,139,77,62,180.5
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,GE,1201,Mann,38,157.7,142.3,15.4,110.8
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,VD,1003,Frau,26,111.8,118.9,-7.1,94
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,VD,1003,Frau,38,126.9,183.6,-56.7,69.1
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,VD,1003,Mann,26,111.8,74.1,37.7,150.9
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,VD,1003,Mann,38,126.9,137.6,-10.7,92.2
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Frau,26,84,59.7,24.3,140.7
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Frau,38,95.3,86.7,8.6,109.9
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Mann,26,84,38,46,221.1
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Mann,38,95.3,69.2,26.1,137.7
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Frau,26,90.5,102,-11.5,88.7
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Frau,38,102.7,148.9,-46.2,69
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Mann,26,90.5,64.7,25.8,139.9
+SWICA,Hospita Halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Mann,38,102.7,118.2,-15.5,86.9
+SWICA,Hospita Privat,privat,Spital Privat,BE,3011,Frau,26,97.3,124.2,-26.9,78.3
+SWICA,Hospita Privat,privat,Spital Privat,BE,3011,Frau,38,110.5,192,-81.5,57.6
+SWICA,Hospita Privat,privat,Spital Privat,BE,3011,Mann,26,97.3,77.7,19.6,125.2
+SWICA,Hospita Privat,privat,Spital Privat,BE,3011,Mann,38,110.5,143.5,-33,77
+SWICA,Hospita Privat,privat,Spital Privat,BS,4051,Frau,26,161.8,126.3,35.5,128.1
+SWICA,Hospita Privat,privat,Spital Privat,BS,4051,Frau,38,183.7,195.5,-11.8,94
+SWICA,Hospita Privat,privat,Spital Privat,BS,4051,Mann,26,161.8,79.1,82.7,204.6
+SWICA,Hospita Privat,privat,Spital Privat,BS,4051,Mann,38,183.7,146.2,37.5,125.6
+SWICA,Hospita Privat,privat,Spital Privat,GE,1201,Frau,26,166.5,127.8,38.7,130.3
+SWICA,Hospita Privat,privat,Spital Privat,GE,1201,Frau,38,189,197.9,-8.9,95.5
+SWICA,Hospita Privat,privat,Spital Privat,GE,1201,Mann,26,166.5,79.9,86.6,208.4
+SWICA,Hospita Privat,privat,Spital Privat,GE,1201,Mann,38,189,147.8,41.2,127.9
+SWICA,Hospita Privat,privat,Spital Privat,VD,1003,Frau,26,150.7,121.7,29,123.8
+SWICA,Hospita Privat,privat,Spital Privat,VD,1003,Frau,38,171,188.4,-17.4,90.8
+SWICA,Hospita Privat,privat,Spital Privat,VD,1003,Mann,26,150.7,76.1,74.6,198
+SWICA,Hospita Privat,privat,Spital Privat,VD,1003,Mann,38,171,140.8,30.2,121.4
+SWICA,Hospita Privat,privat,Spital Privat,ZG,6300,Frau,26,128.5,125.4,3.1,102.5
+SWICA,Hospita Privat,privat,Spital Privat,ZG,6300,Frau,38,145.9,193.9,-48,75.2
+SWICA,Hospita Privat,privat,Spital Privat,ZG,6300,Mann,26,128.5,78.5,50,163.7
+SWICA,Hospita Privat,privat,Spital Privat,ZG,6300,Mann,38,145.9,145,0.9,100.6
+SWICA,Hospita Privat,privat,Spital Privat,ZH,8001,Frau,26,165.5,121.7,43.8,136
+SWICA,Hospita Privat,privat,Spital Privat,ZH,8001,Frau,38,187.9,188.4,-0.5,99.7
+SWICA,Hospita Privat,privat,Spital Privat,ZH,8001,Mann,26,165.5,76.1,89.4,217.5
+SWICA,Hospita Privat,privat,Spital Privat,ZH,8001,Mann,38,187.9,140.8,47.1,133.5
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,BE,3011,Frau,26,97.4,125.3,-27.9,77.7
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,BE,3011,Frau,38,110.5,193.9,-83.4,57
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,BE,3011,Mann,26,82.8,78.3,4.5,105.7
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,BE,3011,Mann,38,94,145,-51,64.8
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,BS,4051,Frau,26,161.9,128.3,33.6,126.2
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,BS,4051,Frau,38,183.8,198.5,-14.7,92.6
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,BS,4051,Mann,26,137.6,80.3,57.3,171.4
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,BS,4051,Mann,38,156.2,148.4,7.8,105.3
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,GE,1201,Frau,26,166.6,128.3,38.3,129.9
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,GE,1201,Frau,38,189.1,198.5,-9.4,95.3
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,GE,1201,Mann,26,141.7,80.3,61.4,176.5
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,GE,1201,Mann,38,160.8,148.4,12.4,108.4
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,VD,1003,Frau,26,150.8,122.2,28.6,123.4
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,VD,1003,Frau,38,171.1,189.1,-18,90.5
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,VD,1003,Mann,26,128.2,76.4,51.8,167.8
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,VD,1003,Mann,38,145.5,141.4,4.1,102.9
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,ZG,6300,Frau,26,131.6,128.3,3.3,102.6
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,ZG,6300,Frau,38,149.3,198.5,-49.2,75.2
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,ZG,6300,Mann,26,111.9,80.3,31.6,139.4
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,ZG,6300,Mann,38,126.9,148.4,-21.5,85.5
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,ZH,8001,Frau,26,165.7,122.2,43.5,135.6
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,ZH,8001,Frau,38,188,189.1,-1.1,99.4
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,ZH,8001,Mann,26,140.8,76.4,64.4,184.3
+SWICA,Hospita Privat Weltweit (BestMed),privat weltweit,Spital Privat Welt,ZH,8001,Mann,38,159.8,141.4,18.4,113
+Sympany,hospita allgemein,allgemein,Spital Allgemein,BE,3011,Frau,26,5.1,2.8,2.3,182.1
+Sympany,hospita allgemein,allgemein,Spital Allgemein,BE,3011,Frau,38,6.4,4.6,1.8,139.1
+Sympany,hospita allgemein,allgemein,Spital Allgemein,BE,3011,Mann,26,5.1,2.8,2.3,182.1
+Sympany,hospita allgemein,allgemein,Spital Allgemein,BE,3011,Mann,38,6.4,4.6,1.8,139.1
+Sympany,hospita allgemein,allgemein,Spital Allgemein,BS,4051,Frau,26,4.9,1.8,3.1,272.2
+Sympany,hospita allgemein,allgemein,Spital Allgemein,BS,4051,Frau,38,6.2,2.9,3.3,213.8
+Sympany,hospita allgemein,allgemein,Spital Allgemein,BS,4051,Mann,26,4.9,1.8,3.1,272.2
+Sympany,hospita allgemein,allgemein,Spital Allgemein,BS,4051,Mann,38,6.2,2.9,3.3,213.8
+Sympany,hospita allgemein,allgemein,Spital Allgemein,GE,1201,Frau,26,5.8,2.2,3.6,263.6
+Sympany,hospita allgemein,allgemein,Spital Allgemein,GE,1201,Frau,38,7.3,3.5,3.8,208.6
+Sympany,hospita allgemein,allgemein,Spital Allgemein,GE,1201,Mann,26,5.8,2.2,3.6,263.6
+Sympany,hospita allgemein,allgemein,Spital Allgemein,GE,1201,Mann,38,7.3,3.5,3.8,208.6
+Sympany,hospita allgemein,allgemein,Spital Allgemein,VD,1003,Frau,26,5.8,1.8,4,322.2
+Sympany,hospita allgemein,allgemein,Spital Allgemein,VD,1003,Frau,38,7.3,2.9,4.4,251.7
+Sympany,hospita allgemein,allgemein,Spital Allgemein,VD,1003,Mann,26,5.8,1.8,4,322.2
+Sympany,hospita allgemein,allgemein,Spital Allgemein,VD,1003,Mann,38,7.3,2.9,4.4,251.7
+Sympany,hospita allgemein,allgemein,Spital Allgemein,ZG,6300,Frau,26,6.6,1.8,4.8,366.7
+Sympany,hospita allgemein,allgemein,Spital Allgemein,ZG,6300,Frau,38,8.3,2.9,5.4,286.2
+Sympany,hospita allgemein,allgemein,Spital Allgemein,ZG,6300,Mann,26,6.6,1.8,4.8,366.7
+Sympany,hospita allgemein,allgemein,Spital Allgemein,ZG,6300,Mann,38,8.3,2.9,5.4,286.2
+Sympany,hospita allgemein,allgemein,Spital Allgemein,ZH,8001,Frau,26,5.3,1.8,3.5,294.4
+Sympany,hospita allgemein,allgemein,Spital Allgemein,ZH,8001,Frau,38,6.7,2.9,3.8,231
+Sympany,hospita allgemein,allgemein,Spital Allgemein,ZH,8001,Mann,26,5.3,1.8,3.5,294.4
+Sympany,hospita allgemein,allgemein,Spital Allgemein,ZH,8001,Mann,38,6.7,2.9,3.8,231
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,BE,3011,Mann,26,61.7,38.9,22.8,158.6
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,BE,3011,Mann,38,83.3,49.9,33.4,166.9
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,BE,3011,Mann,53,203.7,54.9,148.8,371
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,BS,4051,Mann,26,64.4,44.9,19.5,143.4
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,BS,4051,Mann,38,87,57.9,29.1,150.3
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,BS,4051,Mann,53,212.6,63.9,148.7,332.7
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,GE,1201,Mann,26,70.4,52.9,17.5,133.1
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,GE,1201,Mann,38,95.1,67.9,27.2,140.1
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,GE,1201,Mann,53,232.4,74.9,157.5,310.3
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,VD,1003,Mann,26,70.4,52.9,17.5,133.1
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,VD,1003,Mann,38,95.1,67.9,27.2,140.1
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,VD,1003,Mann,53,232.4,74.9,157.5,310.3
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,ZG,6300,Mann,26,51.2,38.9,12.3,131.6
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,ZG,6300,Mann,38,69.2,49.9,19.3,138.7
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,ZG,6300,Mann,53,169,54.9,114.1,307.8
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,ZH,8001,Mann,26,63.2,52.9,10.3,119.5
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,ZH,8001,Mann,38,85.4,67.9,17.5,125.8
+Sympany,hospita flex Var.7,flexibel,Spital Flex Top,ZH,8001,Mann,53,208.6,74.9,133.7,278.5
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,BE,3011,Frau,26,117.8,80.7,37.1,146
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,BE,3011,Frau,38,148.5,117.3,31.2,126.6
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,BE,3011,Mann,26,51.2,51.5,-0.3,99.4
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,BE,3011,Mann,38,66.6,93.4,-26.8,71.3
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,BS,4051,Frau,26,128.2,97.1,31.1,132
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,BS,4051,Frau,38,161.6,141.8,19.8,114
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,BS,4051,Mann,26,55.7,61.7,-6,90.3
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,BS,4051,Mann,38,72.5,112.5,-40,64.4
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,GE,1201,Frau,26,175.5,123.3,52.2,142.3
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,GE,1201,Frau,38,221.3,190.2,31.1,116.4
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,GE,1201,Mann,26,76.3,77,-0.7,99.1
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,GE,1201,Mann,38,99.2,142.3,-43.1,69.7
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,VD,1003,Frau,26,175.5,118.9,56.6,147.6
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,VD,1003,Frau,38,221.3,183.6,37.7,120.5
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,VD,1003,Mann,26,76.3,74.1,2.2,103
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,VD,1003,Mann,38,99.2,137.6,-38.4,72.1
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Frau,26,118,59.7,58.3,197.7
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Frau,38,148.8,86.7,62.1,171.6
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Mann,26,51.3,38,13.3,135
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Mann,38,66.7,69.2,-2.5,96.4
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Frau,26,143.8,102,41.8,141
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Frau,38,181.3,148.9,32.4,121.8
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Mann,26,62.5,64.7,-2.2,96.6
+Sympany,hospita halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Mann,38,81.3,118.2,-36.9,68.8
+Sympany,hospita privat,privat,Spital Privat,BE,3011,Frau,26,217.2,124.2,93,174.9
+Sympany,hospita privat,privat,Spital Privat,BE,3011,Frau,38,274.8,192,82.8,143.1
+Sympany,hospita privat,privat,Spital Privat,BE,3011,Mann,26,94.4,77.7,16.7,121.5
+Sympany,hospita privat,privat,Spital Privat,BE,3011,Mann,38,122.8,143.5,-20.7,85.6
+Sympany,hospita privat,privat,Spital Privat,BS,4051,Frau,26,244.1,126.3,117.8,193.3
+Sympany,hospita privat,privat,Spital Privat,BS,4051,Frau,38,308.8,195.5,113.3,158
+Sympany,hospita privat,privat,Spital Privat,BS,4051,Mann,26,106.1,79.1,27,134.1
+Sympany,hospita privat,privat,Spital Privat,BS,4051,Mann,38,138,146.2,-8.2,94.4
+Sympany,hospita privat,privat,Spital Privat,GE,1201,Frau,26,250.3,127.8,122.5,195.9
+Sympany,hospita privat,privat,Spital Privat,GE,1201,Frau,38,316.7,197.9,118.8,160
+Sympany,hospita privat,privat,Spital Privat,GE,1201,Mann,26,108.8,79.9,28.9,136.2
+Sympany,hospita privat,privat,Spital Privat,GE,1201,Mann,38,141.5,147.8,-6.3,95.7
+Sympany,hospita privat,privat,Spital Privat,VD,1003,Frau,26,250.3,121.7,128.6,205.7
+Sympany,hospita privat,privat,Spital Privat,VD,1003,Frau,38,316.7,188.4,128.3,168.1
+Sympany,hospita privat,privat,Spital Privat,VD,1003,Mann,26,108.8,76.1,32.7,143
+Sympany,hospita privat,privat,Spital Privat,VD,1003,Mann,38,141.5,140.8,0.7,100.5
+Sympany,hospita privat,privat,Spital Privat,ZG,6300,Frau,26,188.6,125.4,63.2,150.4
+Sympany,hospita privat,privat,Spital Privat,ZG,6300,Frau,38,238.7,193.9,44.8,123.1
+Sympany,hospita privat,privat,Spital Privat,ZG,6300,Mann,26,82,78.5,3.5,104.5
+Sympany,hospita privat,privat,Spital Privat,ZG,6300,Mann,38,106.6,145,-38.4,73.5
+Sympany,hospita privat,privat,Spital Privat,ZH,8001,Frau,26,242,121.7,120.3,198.8
+Sympany,hospita privat,privat,Spital Privat,ZH,8001,Frau,38,306.2,188.4,117.8,162.5
+Sympany,hospita privat,privat,Spital Privat,ZH,8001,Mann,26,105.2,76.1,29.1,138.2
+Sympany,hospita privat,privat,Spital Privat,ZH,8001,Mann,38,136.8,140.8,-4,97.2
+Sympany,hospita global,privat weltweit,Spital Privat Welt,BE,3011,Frau,26,253,125.3,127.7,201.9
+Sympany,hospita global,privat weltweit,Spital Privat Welt,BE,3011,Frau,38,320.1,193.9,126.2,165.1
+Sympany,hospita global,privat weltweit,Spital Privat Welt,BE,3011,Mann,26,110,78.3,31.7,140.5
+Sympany,hospita global,privat weltweit,Spital Privat Welt,BE,3011,Mann,38,143,145,-2,98.6
+Sympany,hospita global,privat weltweit,Spital Privat Welt,BS,4051,Frau,26,253.3,128.3,125,197.4
+Sympany,hospita global,privat weltweit,Spital Privat Welt,BS,4051,Frau,38,320.4,198.5,121.9,161.4
+Sympany,hospita global,privat weltweit,Spital Privat Welt,BS,4051,Mann,26,110.1,80.3,29.8,137.1
+Sympany,hospita global,privat weltweit,Spital Privat Welt,BS,4051,Mann,38,143.2,148.4,-5.2,96.5
+Sympany,hospita global,privat weltweit,Spital Privat Welt,GE,1201,Frau,26,258.1,128.3,129.8,201.2
+Sympany,hospita global,privat weltweit,Spital Privat Welt,GE,1201,Frau,38,326.6,198.5,128.1,164.5
+Sympany,hospita global,privat weltweit,Spital Privat Welt,GE,1201,Mann,26,112.2,80.3,31.9,139.7
+Sympany,hospita global,privat weltweit,Spital Privat Welt,GE,1201,Mann,38,145.9,148.4,-2.5,98.3
+Sympany,hospita global,privat weltweit,Spital Privat Welt,VD,1003,Frau,26,258.1,122.2,135.9,211.2
+Sympany,hospita global,privat weltweit,Spital Privat Welt,VD,1003,Frau,38,326.6,189.1,137.5,172.7
+Sympany,hospita global,privat weltweit,Spital Privat Welt,VD,1003,Mann,26,112.2,76.4,35.8,146.9
+Sympany,hospita global,privat weltweit,Spital Privat Welt,VD,1003,Mann,38,145.9,141.4,4.5,103.2
+Sympany,hospita global,privat weltweit,Spital Privat Welt,ZG,6300,Frau,26,198.3,128.3,70,154.6
+Sympany,hospita global,privat weltweit,Spital Privat Welt,ZG,6300,Frau,38,250.9,198.5,52.4,126.4
+Sympany,hospita global,privat weltweit,Spital Privat Welt,ZG,6300,Mann,26,86.2,80.3,5.9,107.3
+Sympany,hospita global,privat weltweit,Spital Privat Welt,ZG,6300,Mann,38,112.1,148.4,-36.3,75.5
+Sympany,hospita global,privat weltweit,Spital Privat Welt,ZH,8001,Frau,26,253,122.2,130.8,207
+Sympany,hospita global,privat weltweit,Spital Privat Welt,ZH,8001,Frau,38,320.1,189.1,131,169.3
+Sympany,hospita global,privat weltweit,Spital Privat Welt,ZH,8001,Mann,26,110,76.4,33.6,144
+Sympany,hospita global,privat weltweit,Spital Privat Welt,ZH,8001,Mann,38,143,141.4,1.6,101.1
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,BE,3011,Frau,26,1.75,2.8,-1.05,62.5
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,BE,3011,Frau,38,1.75,4.6,-2.85,38
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,BE,3011,Mann,26,1.3,2.8,-1.5,46.4
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,BE,3011,Mann,38,1.3,4.6,-3.3,28.3
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,BS,4051,Frau,26,1.85,1.8,0.05,102.8
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,BS,4051,Frau,38,1.85,2.9,-1.05,63.8
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,BS,4051,Mann,26,1.35,1.8,-0.45,75
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,BS,4051,Mann,38,1.35,2.9,-1.55,46.6
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,GE,1201,Frau,26,2,2.2,-0.2,90.9
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,GE,1201,Frau,38,2,3.5,-1.5,57.1
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,GE,1201,Mann,26,1.5,2.2,-0.7,68.2
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,GE,1201,Mann,38,1.5,3.5,-2,42.9
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,VD,1003,Frau,26,2,1.8,0.2,111.1
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,VD,1003,Frau,38,2,2.9,-0.9,69
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,VD,1003,Mann,26,1.5,1.8,-0.3,83.3
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,VD,1003,Mann,38,1.5,2.9,-1.4,51.7
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,ZG,6300,Frau,26,1.85,1.8,0.05,102.8
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,ZG,6300,Frau,38,1.85,2.9,-1.05,63.8
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,ZG,6300,Mann,26,1.35,1.8,-0.45,75
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,ZG,6300,Mann,38,1.35,2.9,-1.55,46.6
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,ZH,8001,Frau,26,1.85,1.8,0.05,102.8
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,ZH,8001,Frau,38,1.85,2.9,-1.05,63.8
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,ZH,8001,Mann,26,1.35,1.8,-0.45,75
+Visana,Hospital Allgemein,allgemein,Spital Allgemein,ZH,8001,Mann,38,1.35,2.9,-1.55,46.6
+Visana,Spital Flex,flexibel,Spital Flex Top,BE,3011,Frau,26,27.1,38.9,-11.8,69.7
+Visana,Spital Flex,flexibel,Spital Flex Top,BE,3011,Frau,38,31.1,49.9,-18.8,62.3
+Visana,Spital Flex,flexibel,Spital Flex Top,BE,3011,Frau,53,49.8,54.9,-5.1,90.7
+Visana,Spital Flex,flexibel,Spital Flex Top,BE,3011,Mann,26,19.2,38.9,-19.7,49.4
+Visana,Spital Flex,flexibel,Spital Flex Top,BE,3011,Mann,38,21.5,49.9,-28.4,43.1
+Visana,Spital Flex,flexibel,Spital Flex Top,BE,3011,Mann,53,46.5,54.9,-8.4,84.7
+Visana,Spital Flex,flexibel,Spital Flex Top,BS,4051,Frau,26,27.6,44.9,-17.3,61.5
+Visana,Spital Flex,flexibel,Spital Flex Top,BS,4051,Frau,38,31.7,57.9,-26.2,54.7
+Visana,Spital Flex,flexibel,Spital Flex Top,BS,4051,Frau,53,50.7,63.9,-13.2,79.3
+Visana,Spital Flex,flexibel,Spital Flex Top,BS,4051,Mann,26,19.6,44.9,-25.3,43.7
+Visana,Spital Flex,flexibel,Spital Flex Top,BS,4051,Mann,38,21.9,57.9,-36,37.8
+Visana,Spital Flex,flexibel,Spital Flex Top,BS,4051,Mann,53,47.5,63.9,-16.4,74.3
+Visana,Spital Flex,flexibel,Spital Flex Top,GE,1201,Frau,26,34,52.9,-18.9,64.3
+Visana,Spital Flex,flexibel,Spital Flex Top,GE,1201,Frau,38,39.1,67.9,-28.8,57.6
+Visana,Spital Flex,flexibel,Spital Flex Top,GE,1201,Frau,53,62.5,74.9,-12.4,83.4
+Visana,Spital Flex,flexibel,Spital Flex Top,GE,1201,Mann,26,24.1,52.9,-28.8,45.6
+Visana,Spital Flex,flexibel,Spital Flex Top,GE,1201,Mann,38,27,67.9,-40.9,39.8
+Visana,Spital Flex,flexibel,Spital Flex Top,GE,1201,Mann,53,58.4,74.9,-16.5,78
+Visana,Spital Flex,flexibel,Spital Flex Top,VD,1003,Frau,26,34,52.9,-18.9,64.3
+Visana,Spital Flex,flexibel,Spital Flex Top,VD,1003,Frau,38,39.1,67.9,-28.8,57.6
+Visana,Spital Flex,flexibel,Spital Flex Top,VD,1003,Frau,53,62.5,74.9,-12.4,83.4
+Visana,Spital Flex,flexibel,Spital Flex Top,VD,1003,Mann,26,24.1,52.9,-28.8,45.6
+Visana,Spital Flex,flexibel,Spital Flex Top,VD,1003,Mann,38,27,67.9,-40.9,39.8
+Visana,Spital Flex,flexibel,Spital Flex Top,VD,1003,Mann,53,58.4,74.9,-16.5,78
+Visana,Spital Flex,flexibel,Spital Flex Top,ZG,6300,Frau,26,27.6,38.9,-11.3,71
+Visana,Spital Flex,flexibel,Spital Flex Top,ZG,6300,Frau,38,31.7,49.9,-18.2,63.5
+Visana,Spital Flex,flexibel,Spital Flex Top,ZG,6300,Frau,53,50.7,54.9,-4.2,92.3
+Visana,Spital Flex,flexibel,Spital Flex Top,ZG,6300,Mann,26,19.6,38.9,-19.3,50.4
+Visana,Spital Flex,flexibel,Spital Flex Top,ZG,6300,Mann,38,21.9,49.9,-28,43.9
+Visana,Spital Flex,flexibel,Spital Flex Top,ZG,6300,Mann,53,47.5,54.9,-7.4,86.5
+Visana,Spital Flex,flexibel,Spital Flex Top,ZH,8001,Frau,26,27.6,52.9,-25.3,52.2
+Visana,Spital Flex,flexibel,Spital Flex Top,ZH,8001,Frau,38,31.7,67.9,-36.2,46.7
+Visana,Spital Flex,flexibel,Spital Flex Top,ZH,8001,Frau,53,50.7,74.9,-24.2,67.7
+Visana,Spital Flex,flexibel,Spital Flex Top,ZH,8001,Mann,26,19.6,52.9,-33.3,37.1
+Visana,Spital Flex,flexibel,Spital Flex Top,ZH,8001,Mann,38,21.9,67.9,-46,32.3
+Visana,Spital Flex,flexibel,Spital Flex Top,ZH,8001,Mann,53,47.5,74.9,-27.4,63.4
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,BE,3011,Frau,26,144.55,80.7,63.85,179.1
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,BE,3011,Frau,38,144.55,117.3,27.25,123.2
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,BE,3011,Mann,26,95.1,51.5,43.6,184.7
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,BE,3011,Mann,38,95.1,93.4,1.7,101.8
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,BS,4051,Frau,26,152.15,97.1,55.05,156.7
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,BS,4051,Frau,38,152.15,141.8,10.35,107.3
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,BS,4051,Mann,26,100.15,61.7,38.45,162.3
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,BS,4051,Mann,38,100.15,112.5,-12.35,89
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,GE,1201,Frau,26,167.35,123.3,44.05,135.7
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,GE,1201,Frau,38,167.35,190.2,-22.85,88
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,GE,1201,Mann,26,110.15,77,33.15,143.1
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,GE,1201,Mann,38,110.15,142.3,-32.15,77.4
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,VD,1003,Frau,26,167.35,118.9,48.45,140.7
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,VD,1003,Frau,38,167.35,183.6,-16.25,91.1
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,VD,1003,Mann,26,110.15,74.1,36.05,148.7
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,VD,1003,Mann,38,110.15,137.6,-27.45,80.1
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Frau,26,152.15,59.7,92.45,254.9
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Frau,38,152.15,86.7,65.45,175.5
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Mann,26,100.15,38,62.15,263.6
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,ZG,6300,Mann,38,100.15,69.2,30.95,144.7
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Frau,26,152.15,102,50.15,149.2
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Frau,38,152.15,148.9,3.25,102.2
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Mann,26,100.15,64.7,35.45,154.8
+Visana,Hospital Halbprivat,halbprivat,Spital Halbprivat,ZH,8001,Mann,38,100.15,118.2,-18.05,84.7
+Visana,Hospital Privat Europa,privat,Spital Privat,BE,3011,Frau,26,224.5,124.2,100.3,180.8
+Visana,Hospital Privat Europa,privat,Spital Privat,BE,3011,Frau,38,228.15,192,36.15,118.8
+Visana,Hospital Privat Europa,privat,Spital Privat,BE,3011,Mann,26,144.8,77.7,67.1,186.4
+Visana,Hospital Privat Europa,privat,Spital Privat,BE,3011,Mann,38,161.9,143.5,18.4,112.8
+Visana,Hospital Privat Europa,privat,Spital Privat,BS,4051,Frau,26,236.25,126.3,109.95,187.1
+Visana,Hospital Privat Europa,privat,Spital Privat,BS,4051,Frau,38,240.15,195.5,44.65,122.8
+Visana,Hospital Privat Europa,privat,Spital Privat,BS,4051,Mann,26,152.4,79.1,73.3,192.7
+Visana,Hospital Privat Europa,privat,Spital Privat,BS,4051,Mann,38,170.4,146.2,24.2,116.6
+Visana,Hospital Privat Europa,privat,Spital Privat,GE,1201,Frau,26,259.9,127.8,132.1,203.4
+Visana,Hospital Privat Europa,privat,Spital Privat,GE,1201,Frau,38,264.15,197.9,66.25,133.5
+Visana,Hospital Privat Europa,privat,Spital Privat,GE,1201,Mann,26,167.7,79.9,87.8,209.9
+Visana,Hospital Privat Europa,privat,Spital Privat,GE,1201,Mann,38,187.5,147.8,39.7,126.9
+Visana,Hospital Privat Europa,privat,Spital Privat,VD,1003,Frau,26,259.9,121.7,138.2,213.6
+Visana,Hospital Privat Europa,privat,Spital Privat,VD,1003,Frau,38,264.15,188.4,75.75,140.2
+Visana,Hospital Privat Europa,privat,Spital Privat,VD,1003,Mann,26,167.7,76.1,91.6,220.4
+Visana,Hospital Privat Europa,privat,Spital Privat,VD,1003,Mann,38,187.5,140.8,46.7,133.2
+Visana,Hospital Privat Europa,privat,Spital Privat,ZG,6300,Frau,26,236.25,125.4,110.85,188.4
+Visana,Hospital Privat Europa,privat,Spital Privat,ZG,6300,Frau,38,240.15,193.9,46.25,123.9
+Visana,Hospital Privat Europa,privat,Spital Privat,ZG,6300,Mann,26,152.4,78.5,73.9,194.1
+Visana,Hospital Privat Europa,privat,Spital Privat,ZG,6300,Mann,38,170.4,145,25.4,117.5
+Visana,Hospital Privat Europa,privat,Spital Privat,ZH,8001,Frau,26,236.25,121.7,114.55,194.1
+Visana,Hospital Privat Europa,privat,Spital Privat,ZH,8001,Frau,38,240.15,188.4,51.75,127.5
+Visana,Hospital Privat Europa,privat,Spital Privat,ZH,8001,Mann,26,152.4,76.1,76.3,200.3
+Visana,Hospital Privat Europa,privat,Spital Privat,ZH,8001,Mann,38,170.4,140.8,29.6,121
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,BE,3011,Frau,26,256.65,125.3,131.35,204.8
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,BE,3011,Frau,38,256.65,193.9,62.75,132.4
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,BE,3011,Mann,26,165.6,78.3,87.3,211.5
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,BE,3011,Mann,38,182.1,145,37.1,125.6
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,BS,4051,Frau,26,270.15,128.3,141.85,210.6
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,BS,4051,Frau,38,270.15,198.5,71.65,136.1
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,BS,4051,Mann,26,174.3,80.3,94,217.1
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,BS,4051,Mann,38,191.7,148.4,43.3,129.2
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,GE,1201,Frau,26,297.2,128.3,168.9,231.6
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,GE,1201,Frau,38,297.2,198.5,98.7,149.7
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,GE,1201,Mann,26,191.7,80.3,111.4,238.7
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,GE,1201,Mann,38,210.95,148.4,62.55,142.1
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,VD,1003,Frau,26,297.2,122.2,175,243.2
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,VD,1003,Frau,38,297.2,189.1,108.1,157.2
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,VD,1003,Mann,26,191.7,76.4,115.3,250.9
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,VD,1003,Mann,38,210.95,141.4,69.55,149.2
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,ZG,6300,Frau,26,270.15,128.3,141.85,210.6
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,ZG,6300,Frau,38,270.15,198.5,71.65,136.1
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,ZG,6300,Mann,26,174.3,80.3,94,217.1
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,ZG,6300,Mann,38,191.7,148.4,43.3,129.2
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,ZH,8001,Frau,26,270.15,122.2,147.95,221.1
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,ZH,8001,Frau,38,270.15,189.1,81.05,142.9
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,ZH,8001,Mann,26,174.3,76.4,97.9,228.1
+Visana,Hospital Privat Welt,privat weltweit,Spital Privat Welt,ZH,8001,Mann,38,191.7,141.4,50.3,135.6
