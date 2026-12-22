@@ -17,7 +17,7 @@
 
 #define BATCH_SIZE 2
 #define LEARNING_RATE 1e-3f
-#define EPOCHS 5
+#define EPOCHS 8
 #define TRAIN_SHARE 0.9
 #define NEW_TOKENS 40
 #define SEED 42

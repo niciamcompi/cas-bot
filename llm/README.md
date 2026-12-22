@@ -59,3 +59,29 @@ dropout is implemented but switched off.
   memory, which the article names as the better solution.
 - The last 10% of the corpus are held out. `weights.bin` holds the epoch with the
   lowest validation loss.
+
+## Results
+
+Default settings (batch size 2, learning rate 1e-3, 8 epochs), about 20 minutes on
+one core of a 2.3 GHz Xeon. The loss is measured on the held-out text.
+
+| | Loss | Perplexity |
+|---|---|---|
+| Guessing at random, ln(2048) | 7.62 | 2,048 |
+| Untrained weights | 7.63 | 2,066 |
+| Trained weights | 4.88 | 132 |
+
+The article reports 3.95, but for a batch of its training text, so the numbers are not
+comparable. The training loss of the last epoch here is 4.21.
+
+More epochs still help a little: a run planned for 14 epochs was at 4.76 after 12.
+
+```
+$ ./llm run merges.bin "ROMEO:" 40
+ROMEO: and the kingdom, I dream not.
+But if not, my lord, that is not the kingdom unge
+That is not the kingdom unclectory
+```
+
+The model picks up spelling, line structure and speaker names, but no meaning.
+Decoding is greedy, so the same prompt always gives the same text and phrases repeat.
